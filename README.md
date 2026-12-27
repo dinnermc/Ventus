@@ -69,7 +69,7 @@ Aeronautics.
 
 ## AI Usage Disclosure
 
-The codebase for Endless Gravity has been primarily developed and debugged using Large Language Models (LLMs), with human direction guiding the design, feature scope, and in-game testing. This note is included for transparency with players, modpack authors, and addon developers — if you run into bugs, edge cases, or compatibility issues, feedback and bug reports are always welcome.
+The codebase for Ventus has been primarily developed and debugged using Large Language Models (LLMs), with human direction guiding the design, feature scope, and in-game testing. This note is included for transparency with players, modpack authors, and addon developers — if you run into bugs, edge cases, or compatibility issues, feedback and bug reports are always welcome.
 
 ## License
 
