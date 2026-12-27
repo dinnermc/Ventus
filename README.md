@@ -67,6 +67,10 @@ Sable sub-level physics by [RyanHCode](https://github.com/ryanhcode); the mod an
 dinner. Ventus is an unofficial addon — it is not affiliated with Sable, Create or Create
 Aeronautics.
 
+## AI Usage Disclosure
+
+The codebase for Endless Gravity has been primarily developed and debugged using Large Language Models (LLMs), with human direction guiding the design, feature scope, and in-game testing. This note is included for transparency with players, modpack authors, and addon developers — if you run into bugs, edge cases, or compatibility issues, feedback and bug reports are always welcome.
+
 ## License
 
 Apache License 2.0. See [`LICENSE`](https://github.com/dinnermc/Ventus/blob/main/LICENSE).
